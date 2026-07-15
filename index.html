@@ -1,149 +1,33 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Segoe UI',sans-serif;
-}
+<!DOCTYPE html>
+<html lang="en">
 
-body{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    min-height:100vh;
-    background:linear-gradient(135deg,#4facfe,#00c6fb,#6a11cb);
-    background-size:400% 400%;
-    animation:bg 12s ease infinite;
-}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
 
-@keyframes bg{
-    0%{background-position:0% 50%;}
-    50%{background-position:100% 50%;}
-    100%{background-position:0% 50%;}
-}
+    <link rel="stylesheet" href="style.css">
+</head>
 
-.container{
-    width:380px;
-    padding:30px;
-    border-radius:25px;
-    backdrop-filter:blur(18px);
-    background:rgba(255,255,255,.15);
-    border:1px solid rgba(255,255,255,.3);
-    box-shadow:0 8px 30px rgba(0,0,0,.25);
-    text-align:center;
-    color:white;
-}
+<body>
 
-h1{
-    margin-bottom:20px;
-}
+    <div class="container">
+        <h1>🌤️ Weather App</h1>
 
-.search-box{
-    display:flex;
-    gap:10px;
-    margin-bottom:25px;
-}
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Enter city name">
+            <button onclick="getWeather()">Search</button>
+        </div>
 
-input{
-    flex:1;
-    padding:12px;
-    border:none;
-    outline:none;
-    border-radius:12px;
-    font-size:16px;
-}
+        <div id="weather">
+            <h2>Search your city</h2>
+            <p>🌍 Get live weather information</p>
+        </div>
+    </div>
 
-button{
-    padding:12px 18px;
-    border:none;
-    border-radius:12px;
-    background:#ffffff;
-    color:#333;
-    font-weight:bold;
-    cursor:pointer;
-    transition:.3s;
-}
 
-button:hover{
-    transform:scale(1.05);
-}
+    <script src="script.js"></script>
 
-#weather img{
-    width:100px;
-}
+</body>
 
-#weather h2{
-    margin-top:10px;
-}
-
-#weather h1{
-    font-size:60px;
-    margin:10px 0;
-}
-
-#weather p{
-    margin:8px 0;
-    font-size:18px;
-}
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-#weather {
-    animation: fadeIn 0.8s ease;
-}
-@keyframes float {
-    0% {
-        transform: translateY(0px);
-    }
-    50% {
-        transform: translateY(-10px);
-    }
-    100% {
-        transform: translateY(0px);
-    }
-}
-#weather img {
-    width: 120px;
-    animation: float 3s ease-in-out infinite;
-}
-button {
-    transition: 0.3s;
-}
-
-button:hover {
-    transform: scale(1.08);
-    box-shadow: 0 8px 20px rgba(255,255,255,0.4);
-}
-
-button:active {
-    transform: scale(0.95);
-}
-.container {
-    transition: .4s;
-}
-
-.container:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 20px 50px rgba(0,0,0,.35);
-}
-#weather h1 {
-    animation: zoom 0.8s ease;
-}
-
-@keyframes zoom {
-    from {
-        transform: scale(.5);
-        opacity: 0;
-    }
-    to {
-        transform: scale(1);
-        opacity: 1;
-    }
-}
+</html>
